@@ -1,4 +1,4 @@
-# 🧮 Calculator  
+# 🧮  JavaScript-Calculator
 ### A Simple Calculator App  
 
 A clean and interactive calculator built with **HTML**, **CSS**, and **JavaScript**.  
